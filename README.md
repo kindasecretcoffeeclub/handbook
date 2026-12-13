@@ -1,2 +1,3 @@
 # handbook
-Handbook contains all operations and governance related data for the club.
+
+Handbook contains all operations and governance related documentation for the club.
